@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="Talapat_App_Api/Talabat_App_Api.csproj" />
+  <Project Path="Talapat_App_Domain/Talabat_App_Domain.csproj" />
+  <Project Path="Talapat_App_Infrastructure/Talabat_App_Infrastructure.csproj" />
+  <Project Path="Talapat_App_Service/Talabat_App_Application.csproj" />
+</Solution>
